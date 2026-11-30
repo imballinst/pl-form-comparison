@@ -4178,5 +4178,157 @@
       "corners": 3,
       "offsides": 0
     }
+  },
+  "2026-11-27_Nottingham Forest_Chelsea": {
+    "officials": [
+      {
+        "name": "Andrew Madley",
+        "role": "Referee"
+      },
+      {
+        "name": "Tim Wood",
+        "role": "AR1"
+      },
+      {
+        "name": "Craig Taylor",
+        "role": "AR2"
+      },
+      {
+        "name": "Sam Allison",
+        "role": "4th"
+      },
+      {
+        "name": "Jarred Gillett",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 15,
+      "corners": 1,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 2,
+      "offsides": 0
+    }
+  },
+  "2026-11-28_Ipswich Town_Aston Villa": {
+    "officials": [
+      {
+        "name": "Michael Salisbury",
+        "role": "Referee"
+      },
+      {
+        "name": "Scott Ledger",
+        "role": "AR1"
+      },
+      {
+        "name": "Akil Howson",
+        "role": "AR2"
+      },
+      {
+        "name": "Lewis Smith",
+        "role": "4th"
+      },
+      {
+        "name": "Stuart Attwell",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 16,
+      "corners": 4,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 5,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 7,
+      "offsides": 1
+    }
+  },
+  "2026-11-28_Leeds United_Coventry City": {
+    "officials": [
+      {
+        "name": "Paul Tierney",
+        "role": "Referee"
+      },
+      {
+        "name": "Matthew Wilkes",
+        "role": "AR1"
+      },
+      {
+        "name": "Samuel Lewis",
+        "role": "AR2"
+      },
+      {
+        "name": "Thomas Bramall",
+        "role": "4th"
+      },
+      {
+        "name": "Paul Howard",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 12,
+      "corners": 9,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 3,
+      "offsides": 1
+    }
+  },
+  "2026-11-28_Manchester United_Brentford": {
+    "officials": [
+      {
+        "name": "Robert Jones",
+        "role": "Referee"
+      },
+      {
+        "name": "Gary Beswick",
+        "role": "AR1"
+      },
+      {
+        "name": "Nick Greenhalgh",
+        "role": "AR2"
+      },
+      {
+        "name": "Andrew Madley",
+        "role": "4th"
+      },
+      {
+        "name": "Andrew Kitchen",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 9,
+      "corners": 5,
+      "offsides": 2
+    },
+    "away": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 17,
+      "corners": 5,
+      "offsides": 1
+    }
   }
 }

@@ -5120,7 +5120,7 @@
           "redCards": 1
         },
         "ground": "Anfield",
-        "attendance": null,
+        "attendance": 60343,
         "stats": {
           "referee": "Samuel Barrott",
           "fbref": {
@@ -5216,7 +5216,7 @@
           "redCards": 0
         },
         "ground": "The City Ground",
-        "attendance": null,
+        "attendance": 30851,
         "stats": null
       },
       {
@@ -5241,7 +5241,7 @@
           "redCards": 0
         },
         "ground": "Elland Road",
-        "attendance": null,
+        "attendance": 36896,
         "stats": null
       },
       {
@@ -5266,7 +5266,7 @@
           "redCards": 0
         },
         "ground": "Old Trafford",
-        "attendance": null,
+        "attendance": 74026,
         "stats": null
       },
       {
@@ -5291,7 +5291,7 @@
           "redCards": 0
         },
         "ground": "Portman Road Stadium",
-        "attendance": null,
+        "attendance": 29158,
         "stats": null
       },
       {

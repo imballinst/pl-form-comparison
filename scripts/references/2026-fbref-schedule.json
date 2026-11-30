@@ -1193,7 +1193,7 @@
     "home": "Liverpool",
     "away": "Manchester Utd",
     "score": "4–0",
-    "attendance": null,
+    "attendance": 60343,
     "venue": "Anfield",
     "referee": "Samuel Barrott",
     "matchReportUrl": "https://fbref.com/en/matches/59d787b5/North-West-Derby-Liverpool-Manchester-United-November-22-2026-Premier-League"
@@ -1214,44 +1214,44 @@
     "datetime": "2026-11-27T20:00:00Z",
     "home": "Nottingham",
     "away": "Chelsea",
-    "score": "",
-    "attendance": null,
+    "score": "3–2",
+    "attendance": 30851,
     "venue": "The City Ground",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Andrew Madley",
+    "matchReportUrl": "https://fbref.com/en/matches/a7f7de7d/Nottingham-Forest-Chelsea-November-27-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-28T17:30:00Z",
     "home": "Ipswich Town",
     "away": "Aston Villa",
-    "score": "",
-    "attendance": null,
+    "score": "2–2",
+    "attendance": 29158,
     "venue": "Portman Road Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Michael Salisbury",
+    "matchReportUrl": "https://fbref.com/en/matches/46387c7d/Ipswich-Town-Aston-Villa-November-28-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-28T15:00:00Z",
     "home": "Leeds United",
     "away": "Coventry City",
-    "score": "",
-    "attendance": null,
+    "score": "3–0",
+    "attendance": 36896,
     "venue": "Elland Road",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Paul Tierney",
+    "matchReportUrl": "https://fbref.com/en/matches/b9df0455/Leeds-United-Coventry-City-November-28-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-28T15:00:00Z",
     "home": "Manchester Utd",
     "away": "Brentford",
-    "score": "",
-    "attendance": null,
+    "score": "0–4",
+    "attendance": 74026,
     "venue": "Old Trafford",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Robert Jones",
+    "matchReportUrl": "https://fbref.com/en/matches/755eeddc/Manchester-United-Brentford-November-28-2026-Premier-League"
   },
   {
     "matchweek": 12,
