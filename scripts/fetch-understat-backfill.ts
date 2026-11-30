@@ -169,9 +169,13 @@ async function main() {
   const existingDates = raw?.dates ?? []
   const teamMetaByApp = collectUnderstatTeamMeta(raw)
 
-  const fbrefSchedule: FbrefScheduleEntry[] = JSON.parse(
-    await fs.readFile(`scripts/references/${YEAR}-fbref-schedule.json`, 'utf-8'),
-  )
+  const schedulePath = `scripts/references/${YEAR}-fbref-schedule.json`
+  let fbrefSchedule: FbrefScheduleEntry[]
+  try {
+    fbrefSchedule = JSON.parse(await fs.readFile(schedulePath, 'utf-8'))
+  } catch {
+    throw new Error(`Missing ${schedulePath}; run \`yarn stat:update:fbref\` first (it fetches the schedule).`)
+  }
   console.log(`Loaded ${fbrefSchedule.length} schedule entries for ${YEAR}`)
 
   // Cutoff selection.
