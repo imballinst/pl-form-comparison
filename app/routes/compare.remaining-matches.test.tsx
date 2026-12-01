@@ -85,8 +85,9 @@ test('successfully renders 20 remaining matches plus the 3 default rows', async 
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),
@@ -130,8 +131,9 @@ test('a team shows real score tags for the past two seasons it played against th
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),
@@ -187,8 +189,9 @@ test('a promoted team shows "-" score tags for the seasons before it joined the 
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),
@@ -234,8 +237,9 @@ test('a team present in all seasons shows real score tags for prior seasons', as
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),
@@ -296,8 +300,9 @@ test('past season match respects venue orientation when two legs exist between s
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),

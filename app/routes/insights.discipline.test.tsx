@@ -116,8 +116,9 @@ function createStub() {
       loader: ({ request }) =>
         clientLoader({
           request,
+          url: new URL('http://localhost/'),
           context: new RouterContextProvider(),
-          unstable_pattern: '',
+          pattern: '',
           async serverLoader() {},
           params: {},
         }),
