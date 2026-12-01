@@ -1258,66 +1258,66 @@
     "datetime": "2026-11-29T16:30:00Z",
     "home": "Arsenal",
     "away": "Manchester City",
-    "score": "",
-    "attendance": null,
+    "score": "2–2",
+    "attendance": 60243,
     "venue": "Emirates Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "John Brooks",
+    "matchReportUrl": "https://fbref.com/en/matches/0e22eb90/Arsenal-Manchester-City-November-29-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-29T14:05:00Z",
     "home": "Brighton",
     "away": "Newcastle",
-    "score": "",
-    "attendance": null,
+    "score": "0–1",
+    "attendance": 31759,
     "venue": "The American Express Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Simon Hooper",
+    "matchReportUrl": "https://fbref.com/en/matches/cf7d6d62/Brighton-and-Hove-Albion-Newcastle-United-November-29-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-29T14:05:00Z",
     "home": "Crystal Palace",
     "away": "Hull City",
-    "score": "",
-    "attendance": null,
+    "score": "2–3",
+    "attendance": 25035,
     "venue": "Selhurst Park",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Jarred Gillett",
+    "matchReportUrl": "https://fbref.com/en/matches/364b4281/Crystal-Palace-Hull-City-November-29-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-29T12:00:00Z",
     "home": "Everton",
     "away": "Liverpool",
-    "score": "",
-    "attendance": null,
+    "score": "1–1",
+    "attendance": 52681,
     "venue": "Hill Dickinson Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Michael Oliver",
+    "matchReportUrl": "https://fbref.com/en/matches/140329db/Merseyside-Derby-Everton-Liverpool-November-29-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-29T14:05:00Z",
     "home": "Fulham",
     "away": "Bournemouth",
-    "score": "",
-    "attendance": null,
+    "score": "1–2",
+    "attendance": 27331,
     "venue": "Craven Cottage",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Stuart Attwell",
+    "matchReportUrl": "https://fbref.com/en/matches/86a4460d/Fulham-Bournemouth-November-29-2026-Premier-League"
   },
   {
     "matchweek": 12,
     "datetime": "2026-11-29T14:05:00Z",
     "home": "Sunderland",
     "away": "Tottenham",
-    "score": "",
+    "score": "0–2",
     "attendance": null,
     "venue": "Stadium of Light",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Peter Bankes",
+    "matchReportUrl": "https://fbref.com/en/matches/d2a72916/Sunderland-Tottenham-Hotspur-November-29-2026-Premier-League"
   },
   {
     "matchweek": 13,

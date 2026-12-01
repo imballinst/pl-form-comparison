@@ -10,7 +10,7 @@
     "stat:all": "tsx scripts/fetch-understat.ts && python3 scripts/fetch-fbref-schedule.py && python3 scripts/fetch-fbref-match-details.py && tsx scripts/merge-migration.ts && tsx scripts/derive-table.ts",
     "stat:update:understat": "tsx scripts/fetch-understat.ts && tsx scripts/merge-migration.ts && tsx scripts/derive-table.ts",
     "stat:update:understat:backfill": "tsx scripts/fetch-understat-backfill.ts && tsx scripts/merge-migration.ts && tsx scripts/derive-table.ts",
-    "stat:update:fbref": "python3 scripts/fetch-fbref-schedule.py && python3 scripts/fetch-fbref-match-details.py && tsx scripts/merge-migration.ts",
+    "stat:update:fbref": "python3 scripts/fetch-fbref-schedule.py && python3 scripts/fetch-fbref-match-details.py && tsx scripts/fetch-understat-backfill.ts && tsx scripts/merge-migration.ts && tsx scripts/derive-table.ts",
     "stat:merge": "tsx scripts/merge-migration.ts",
     "stat:postprocess": "tsx scripts/merge-migration.ts && tsx scripts/derive-table.ts",
     "venv": "source .venv/bin/activate",

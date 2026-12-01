@@ -4330,5 +4330,233 @@
       "corners": 5,
       "offsides": 1
     }
+  },
+  "2026-11-29_Arsenal_Manchester City": {
+    "officials": [
+      {
+        "name": "John Brooks",
+        "role": "Referee"
+      },
+      {
+        "name": "Ian Hussin",
+        "role": "AR1"
+      },
+      {
+        "name": "Lee Betts",
+        "role": "AR2"
+      },
+      {
+        "name": "Robert Jones",
+        "role": "4th"
+      },
+      {
+        "name": "Darren England",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 18,
+      "corners": 6,
+      "offsides": 3
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 14,
+      "corners": 3,
+      "offsides": 0
+    }
+  },
+  "2026-11-29_Brighton and Hove Albion_Newcastle United": {
+    "officials": [
+      {
+        "name": "Simon Hooper",
+        "role": "Referee"
+      },
+      {
+        "name": "Adrian Holmes",
+        "role": "AR1"
+      },
+      {
+        "name": "Simon Long",
+        "role": "AR2"
+      },
+      {
+        "name": "Samuel Barrott",
+        "role": "4th"
+      },
+      {
+        "name": "James Bell",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 16,
+      "corners": 3,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 12,
+      "corners": 5,
+      "offsides": 4
+    }
+  },
+  "2026-11-29_Crystal Palace_Hull City": {
+    "officials": [
+      {
+        "name": "Jarred Gillett",
+        "role": "Referee"
+      },
+      {
+        "name": "Neil Davies",
+        "role": "AR1"
+      },
+      {
+        "name": "Dan Cook",
+        "role": "AR2"
+      },
+      {
+        "name": "Chris Kavanagh",
+        "role": "4th"
+      },
+      {
+        "name": "Joshua Smith",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 9,
+      "corners": 5,
+      "offsides": 2
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 5,
+      "offsides": 0
+    }
+  },
+  "2026-11-29_Everton_Liverpool": {
+    "officials": [
+      {
+        "name": "Michael Oliver",
+        "role": "Referee"
+      },
+      {
+        "name": "Stuart Burt",
+        "role": "AR1"
+      },
+      {
+        "name": "James Mainwaring",
+        "role": "AR2"
+      },
+      {
+        "name": "Farai Hallam",
+        "role": "4th"
+      },
+      {
+        "name": "Tony Harrington",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 13,
+      "corners": 5,
+      "offsides": 2
+    },
+    "away": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 8,
+      "corners": 9,
+      "offsides": 2
+    }
+  },
+  "2026-11-29_Fulham_Bournemouth": {
+    "officials": [
+      {
+        "name": "Stuart Attwell",
+        "role": "Referee"
+      },
+      {
+        "name": "Constantine Hatzidakis",
+        "role": "AR1"
+      },
+      {
+        "name": "Alex James",
+        "role": "AR2"
+      },
+      {
+        "name": "Matt Donohue",
+        "role": "4th"
+      },
+      {
+        "name": "Paul Howard",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 15,
+      "corners": 3,
+      "offsides": 4
+    },
+    "away": {
+      "yellowCards": 5,
+      "redCards": 1,
+      "fouls": 13,
+      "corners": 2,
+      "offsides": 4
+    }
+  },
+  "2026-11-29_Sunderland_Tottenham Hotspur": {
+    "officials": [
+      {
+        "name": "Peter Bankes",
+        "role": "Referee"
+      },
+      {
+        "name": "Wade Smith",
+        "role": "AR1"
+      },
+      {
+        "name": "Blake Antrobus",
+        "role": "AR2"
+      },
+      {
+        "name": "Oliver Langford",
+        "role": "4th"
+      },
+      {
+        "name": "Craig Pawson",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 1,
+      "fouls": 10,
+      "corners": 1,
+      "offsides": 0
+    },
+    "away": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 13,
+      "corners": 5,
+      "offsides": 3
+    }
   }
 }

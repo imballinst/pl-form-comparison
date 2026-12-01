@@ -3,6 +3,7 @@ import '@testing-library/jest-dom'
 import { screen } from '@testing-library/react'
 import { RouterContextProvider, createRoutesStub } from 'react-router'
 import { expect, test } from 'vitest'
+import { CURRENT_SEASON } from '@/constants'
 import RefereeVenueInfluence, { clientLoader } from './insights.referee-venue-influence'
 
 // Frozen, completed season: expected values derived from public/pl-form-comparison/2025-stats.json
@@ -29,6 +30,23 @@ test('aggregates per-venue fouls and cards for the on-field referees of the sele
   // on-field referee; the rest (assistant referees and VARs) are excluded.
   expect(data).toHaveLength(23)
   expect(data.find((datum) => datum.name === 'Michael Oliver')).toEqual({ name: 'Michael Oliver', ...EXPECTED_MICHAEL_OLIVER_2025 })
+})
+
+test('loads the current season by default from the real data files', async () => {
+  // Regression guard for the current-season default load: the 2026 reference files are refreshed
+  // by the fbref update chain, and a stale snapshot pairing assignments with missing stat entries
+  // used to crash the loader here.
+  const { seasons, chartDataPerSeason, refereeNames } = await callLoader('')
+  expect(seasons).toEqual([CURRENT_SEASON])
+
+  const data = chartDataPerSeason[CURRENT_SEASON]
+  expect(data.length).toBeGreaterThan(0)
+  for (const datum of data) {
+    expect(datum.matches).toBeGreaterThan(0)
+    expect(datum.home.foulsPerGame).toBeGreaterThan(0)
+    expect(datum.away.foulsPerGame).toBeGreaterThan(0)
+  }
+  expect(refereeNames).toEqual(data.map(({ name }) => name).sort())
 })
 
 test.each([
