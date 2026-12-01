@@ -2,10 +2,14 @@ import { sentryReactRouter, type SentryReactRouterBuildOptions } from '@sentry/r
 import { reactRouter } from '@react-router/dev/vite'
 import tailwindcss from '@tailwindcss/vite'
 import path from 'path'
+import { execSync } from 'node:child_process'
 import { defineConfig } from 'vitest/config'
 import { loadEnv } from 'vite'
 
 const BASE = 'pl-form-comparison'
+
+// Same release everywhere: GitHub provides GITHUB_SHA in CI, local builds read git directly.
+const SENTRY_RELEASE = process.env.GITHUB_SHA ?? execSync('git rev-parse HEAD').toString().trim()
 
 export default defineConfig((config) => {
   // Vite doesn't load .env files into process.env when evaluating this config.
@@ -16,6 +20,7 @@ export default defineConfig((config) => {
     org: 'imballinst',
     project: 'pl-form-comparison',
     authToken: process.env.SENTRY_AUTH_TOKEN,
+    release: { name: SENTRY_RELEASE },
     sourcemaps: {
       filesToDeleteAfterUpload: ['build/client/**/*.js.map'],
     },
