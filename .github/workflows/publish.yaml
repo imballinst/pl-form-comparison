@@ -29,6 +29,9 @@ jobs:
 
       - name: Build
         working-directory: .
+        env:
+          VITE_SENTRY_DSN: https://96e3272aa47227abe1d5fe1721803ba9@o4511691687591936.ingest.de.sentry.io/4512528845439056
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
         run: yarn && yarn typecheck && yarn test && yarn build
 
       - name: Upload artifact
