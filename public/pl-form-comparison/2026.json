@@ -6142,9 +6142,9 @@
         "matchId": "31315",
         "matchweek": 14,
         "kickoff": "2026-12-05 12:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 3,
           "name": "Chelsea",
           "id": "80",
           "shortName": "Chelsea",
@@ -6152,24 +6152,46 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Liverpool",
           "id": "87",
           "shortName": "Liverpool",
           "abbr": "LIV",
-          "redCards": 0
+          "redCards": 1
         },
         "ground": "Stamford Bridge",
-        "attendance": null,
-        "stats": null
+        "attendance": 39619,
+        "stats": {
+          "referee": "Simon Hooper",
+          "fbref": {
+            "home": {
+              "yellowCards": 4,
+              "redCards": 0,
+              "fouls": 13,
+              "corners": 7,
+              "offsides": 1
+            },
+            "away": {
+              "yellowCards": 5,
+              "redCards": 1,
+              "fouls": 13,
+              "corners": 3,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31311",
         "matchweek": 14,
         "kickoff": "2026-12-05 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 3,
           "name": "Aston Villa",
           "id": "71",
           "shortName": "Aston Villa",
@@ -6177,7 +6199,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 3,
           "name": "Crystal Palace",
           "id": "78",
           "shortName": "Crystal Palace",
@@ -6185,16 +6207,38 @@
           "redCards": 0
         },
         "ground": "Villa Park",
-        "attendance": null,
-        "stats": null
+        "attendance": 36212,
+        "stats": {
+          "referee": "Stuart Attwell",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 9,
+              "corners": 12,
+              "offsides": 1
+            },
+            "away": {
+              "yellowCards": 5,
+              "redCards": 0,
+              "fouls": 12,
+              "corners": 0,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31310",
         "matchweek": 14,
         "kickoff": "2026-12-05 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Bournemouth",
           "id": "73",
           "shortName": "Bournemouth",
@@ -6202,7 +6246,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 2,
           "name": "Hull City",
           "id": "91",
           "shortName": "Hull City",
@@ -6210,16 +6254,38 @@
           "redCards": 0
         },
         "ground": "Vitality Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 12081,
+        "stats": {
+          "referee": "John Brooks",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 13,
+              "offsides": 4
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 8,
+              "corners": 2,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31318",
         "matchweek": 14,
         "kickoff": "2026-12-05 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 2,
           "name": "Leeds United",
           "id": "245",
           "shortName": "Leeds United",
@@ -6227,7 +6293,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Ipswich Town",
           "id": "285",
           "shortName": "Ipswich Town",
@@ -6235,16 +6301,38 @@
           "redCards": 0
         },
         "ground": "Elland Road",
-        "attendance": null,
-        "stats": null
+        "attendance": 36724,
+        "stats": {
+          "referee": "Joshua Smith",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 3,
+              "offsides": 1
+            },
+            "away": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 12,
+              "corners": 2,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31317",
         "matchweek": 14,
-        "kickoff": "2026-12-05 15:00:00",
-        "period": "Scheduled",
+        "kickoff": "2026-12-05 16:35:00",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 3,
           "name": "Manchester United",
           "id": "89",
           "shortName": "Manchester United",
@@ -6252,7 +6340,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Coventry City",
           "id": "294",
           "shortName": "Coventry City",
@@ -6261,15 +6349,37 @@
         },
         "ground": "Old Trafford",
         "attendance": null,
-        "stats": null
+        "stats": {
+          "referee": "Andrew Madley",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 4,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 5,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31312",
         "matchweek": 14,
         "kickoff": "2026-12-05 17:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Nottingham Forest",
           "id": "249",
           "shortName": "Nottingham Forest",
@@ -6277,7 +6387,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Brighton and Hove Albion",
           "id": "220",
           "shortName": "Brighton and Hove Albion",
@@ -6285,16 +6395,38 @@
           "redCards": 0
         },
         "ground": "The City Ground",
-        "attendance": null,
-        "stats": null
+        "attendance": 30571,
+        "stats": {
+          "referee": "Chris Kavanagh",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 9,
+              "corners": 5,
+              "offsides": 0
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 4,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31314",
         "matchweek": 14,
         "kickoff": "2026-12-05 20:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Brentford",
           "id": "244",
           "shortName": "Brentford",
@@ -6302,7 +6434,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Manchester City",
           "id": "88",
           "shortName": "Manchester City",
@@ -6310,16 +6442,38 @@
           "redCards": 0
         },
         "ground": "Gtech Community Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 17190,
+        "stats": {
+          "referee": "Jarred Gillett",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 19,
+              "corners": 7,
+              "offsides": 3
+            },
+            "away": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 15,
+              "corners": 4,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31316",
         "matchweek": 14,
         "kickoff": "2026-12-06 14:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 2,
           "name": "Everton",
           "id": "72",
           "shortName": "Everton",
@@ -6327,7 +6481,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 2,
           "name": "Fulham",
           "id": "228",
           "shortName": "Fulham",
@@ -6335,24 +6489,46 @@
           "redCards": 0
         },
         "ground": "Hill Dickinson Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 51226,
+        "stats": {
+          "referee": "Samuel Barrott",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 5,
+              "corners": 11,
+              "offsides": 0
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 12,
+              "corners": 5,
+              "offsides": 0
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31319",
         "matchweek": 14,
         "kickoff": "2026-12-06 14:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Newcastle United",
           "id": "86",
           "shortName": "Newcastle United",
           "abbr": "NEW",
-          "redCards": 0
+          "redCards": 1
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Sunderland",
           "id": "77",
           "shortName": "Sunderland",
@@ -6360,16 +6536,38 @@
           "redCards": 0
         },
         "ground": "St James' Park",
-        "attendance": null,
-        "stats": null
+        "attendance": 52667,
+        "stats": {
+          "referee": "Paul Tierney",
+          "fbref": {
+            "home": {
+              "yellowCards": 3,
+              "redCards": 1,
+              "fouls": 13,
+              "corners": 16,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 16,
+              "corners": 0,
+              "offsides": 0
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31313",
         "matchweek": 14,
         "kickoff": "2026-12-06 16:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Tottenham Hotspur",
           "id": "82",
           "shortName": "Tottenham Hotspur",
@@ -6377,7 +6575,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Arsenal",
           "id": "83",
           "shortName": "Arsenal",
@@ -6385,8 +6583,30 @@
           "redCards": 0
         },
         "ground": "Tottenham Hotspur Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 61581,
+        "stats": {
+          "referee": "Michael Oliver",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 16,
+              "corners": 3,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 12,
+              "corners": 3,
+              "offsides": 4
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       }
     ],
     "15": [

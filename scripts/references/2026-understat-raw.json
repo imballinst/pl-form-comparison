@@ -17220,7 +17220,7 @@
     },
     {
       "id": "31315",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "80",
         "title": "Chelsea",
@@ -17232,18 +17232,14 @@
         "short_title": "LIV"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "3",
+        "a": "0"
       },
       "datetime": "2026-12-05 12:30:00"
     },
     {
       "id": "31311",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "71",
         "title": "Aston Villa",
@@ -17255,18 +17251,14 @@
         "short_title": "CRY"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "3",
+        "a": "3"
       },
       "datetime": "2026-12-05 15:00:00"
     },
     {
       "id": "31310",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "73",
         "title": "Bournemouth",
@@ -17278,18 +17270,14 @@
         "short_title": "HUL"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "0",
+        "a": "2"
       },
       "datetime": "2026-12-05 15:00:00"
     },
     {
       "id": "31318",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "245",
         "title": "Leeds",
@@ -17301,18 +17289,14 @@
         "short_title": "IPS"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "1"
       },
       "datetime": "2026-12-05 15:00:00"
     },
     {
       "id": "31317",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "89",
         "title": "Manchester United",
@@ -17324,18 +17308,14 @@
         "short_title": "COV"
       },
       "goals": {
-        "h": null,
-        "a": null
+        "h": "3",
+        "a": "1"
       },
-      "xG": {
-        "h": null,
-        "a": null
-      },
-      "datetime": "2026-12-05 15:00:00"
+      "datetime": "2026-12-05 16:35:00"
     },
     {
       "id": "31312",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "249",
         "title": "Nottingham Forest",
@@ -17347,18 +17327,14 @@
         "short_title": "BRI"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "0",
+        "a": "0"
       },
       "datetime": "2026-12-05 17:30:00"
     },
     {
       "id": "31314",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "244",
         "title": "Brentford",
@@ -17370,18 +17346,14 @@
         "short_title": "MCI"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "1",
+        "a": "1"
       },
       "datetime": "2026-12-05 20:00:00"
     },
     {
       "id": "31316",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "72",
         "title": "Everton",
@@ -17393,18 +17365,14 @@
         "short_title": "FLH"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "2"
       },
       "datetime": "2026-12-06 14:00:00"
     },
     {
       "id": "31319",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "86",
         "title": "Newcastle United",
@@ -17416,18 +17384,14 @@
         "short_title": "SUN"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "0",
+        "a": "1"
       },
       "datetime": "2026-12-06 14:00:00"
     },
     {
       "id": "31313",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "82",
         "title": "Tottenham",
@@ -17439,12 +17403,8 @@
         "short_title": "ARS"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "1",
+        "a": "1"
       },
       "datetime": "2026-12-06 16:30:00"
     },
