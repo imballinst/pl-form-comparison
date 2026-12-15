@@ -1490,7 +1490,7 @@
     "home": "Manchester Utd",
     "away": "Coventry City",
     "score": "3–1",
-    "attendance": null,
+    "attendance": 74111,
     "venue": "Old Trafford",
     "referee": "Andrew Madley",
     "matchReportUrl": "https://fbref.com/en/matches/e450c628/Manchester-United-Coventry-City-December-5-2026-Premier-League"
@@ -1544,110 +1544,110 @@
     "datetime": "2026-12-12T15:00:00Z",
     "home": "Fulham",
     "away": "Brentford",
-    "score": "",
-    "attendance": null,
+    "score": "0–2",
+    "attendance": 27278,
     "venue": "Craven Cottage",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Chris Kavanagh",
+    "matchReportUrl": "https://fbref.com/en/matches/3938d01e/Fulham-Brentford-December-12-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-12T15:00:00Z",
     "home": "Ipswich Town",
     "away": "Newcastle",
-    "score": "",
-    "attendance": null,
+    "score": "0–3",
+    "attendance": 29312,
     "venue": "Portman Road Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Peter Bankes",
+    "matchReportUrl": "https://fbref.com/en/matches/cba92864/Ipswich-Town-Newcastle-United-December-12-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-12T15:00:00Z",
     "home": "Liverpool",
     "away": "Leeds United",
-    "score": "",
-    "attendance": null,
+    "score": "0–0",
+    "attendance": 60414,
     "venue": "Anfield",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Stuart Attwell",
+    "matchReportUrl": "https://fbref.com/en/matches/1c252f38/Liverpool-Leeds-United-December-12-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-12T17:30:00Z",
     "home": "Manchester City",
     "away": "Chelsea",
-    "score": "",
-    "attendance": null,
+    "score": "3–3",
+    "attendance": 60356,
     "venue": "Etihad Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Samuel Barrott",
+    "matchReportUrl": "https://fbref.com/en/matches/55a6e1d4/Manchester-City-Chelsea-December-12-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-13T14:00:00Z",
     "home": "Arsenal",
     "away": "Bournemouth",
-    "score": "",
-    "attendance": null,
+    "score": "4–1",
+    "attendance": 60170,
     "venue": "Emirates Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Andrew Madley",
+    "matchReportUrl": "https://fbref.com/en/matches/eb15c349/Arsenal-Bournemouth-December-13-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-13T14:00:00Z",
     "home": "Brighton",
     "away": "Everton",
-    "score": "",
-    "attendance": null,
+    "score": "2–1",
+    "attendance": 30943,
     "venue": "The American Express Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Darren England",
+    "matchReportUrl": "https://fbref.com/en/matches/051c11c5/Brighton-and-Hove-Albion-Everton-December-13-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-13T16:30:00Z",
     "home": "Coventry City",
     "away": "Aston Villa",
-    "score": "",
-    "attendance": null,
+    "score": "0–6",
+    "attendance": 31572,
     "venue": "Coventry Building Society Arena",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Jarred Gillett",
+    "matchReportUrl": "https://fbref.com/en/matches/d3cf2766/Coventry-City-Aston-Villa-December-13-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-13T19:00:00Z",
     "home": "Crystal Palace",
     "away": "Manchester Utd",
-    "score": "",
+    "score": "2–1",
     "attendance": null,
     "venue": "Selhurst Park",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Simon Hooper",
+    "matchReportUrl": "https://fbref.com/en/matches/d9d1065b/Crystal-Palace-Manchester-United-December-13-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-13T14:00:00Z",
     "home": "Sunderland",
     "away": "Nottingham",
-    "score": "",
-    "attendance": null,
+    "score": "2–2",
+    "attendance": 44858,
     "venue": "Stadium of Light",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Robert Jones",
+    "matchReportUrl": "https://fbref.com/en/matches/beda80a7/Sunderland-Nottingham-Forest-December-13-2026-Premier-League"
   },
   {
     "matchweek": 15,
     "datetime": "2026-12-14T20:00:00Z",
     "home": "Hull City",
     "away": "Tottenham",
-    "score": "",
-    "attendance": null,
+    "score": "2–0",
+    "attendance": 24466,
     "venue": "MKM Stadium",
-    "referee": null,
-    "matchReportUrl": null
+    "referee": "Tony Harrington",
+    "matchReportUrl": "https://fbref.com/en/matches/1664ff97/Hull-City-Tottenham-Hotspur-December-14-2026-Premier-League"
   },
   {
     "matchweek": 16,
