@@ -5698,5 +5698,385 @@
       "corners": 12,
       "offsides": 0
     }
+  },
+  "2026-12-19_Bournemouth_Coventry City": {
+    "officials": [
+      {
+        "name": "Craig Pawson",
+        "role": "Referee"
+      },
+      {
+        "name": "Scott Ledger",
+        "role": "AR1"
+      },
+      {
+        "name": "Matthew Wilkes",
+        "role": "AR2"
+      },
+      {
+        "name": "Will Finnie",
+        "role": "4th"
+      },
+      {
+        "name": "Michael Oliver",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 8,
+      "corners": 14,
+      "offsides": 0
+    },
+    "away": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 7,
+      "corners": 3,
+      "offsides": 0
+    }
+  },
+  "2026-12-19_Brentford_Newcastle United": {
+    "officials": [
+      {
+        "name": "Thomas Bramall",
+        "role": "Referee"
+      },
+      {
+        "name": "Ian Hussin",
+        "role": "AR1"
+      },
+      {
+        "name": "Tim Wood",
+        "role": "AR2"
+      },
+      {
+        "name": "Samuel Barrott",
+        "role": "4th"
+      },
+      {
+        "name": "Michael Salisbury",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 0,
+      "redCards": 1,
+      "fouls": 8,
+      "corners": 3,
+      "offsides": 0
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 7,
+      "corners": 8,
+      "offsides": 4
+    }
+  },
+  "2026-12-19_Leeds United_Fulham": {
+    "officials": [
+      {
+        "name": "Peter Bankes",
+        "role": "Referee"
+      },
+      {
+        "name": "Gary Beswick",
+        "role": "AR1"
+      },
+      {
+        "name": "Blake Antrobus",
+        "role": "AR2"
+      },
+      {
+        "name": "Darren England",
+        "role": "4th"
+      },
+      {
+        "name": "Jarred Gillett",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 8,
+      "corners": 5,
+      "offsides": 3
+    },
+    "away": {
+      "yellowCards": 3,
+      "redCards": 1,
+      "fouls": 11,
+      "corners": 1,
+      "offsides": 4
+    }
+  },
+  "2026-12-19_Liverpool_Tottenham Hotspur": {
+    "officials": [
+      {
+        "name": "Chris Kavanagh",
+        "role": "Referee"
+      },
+      {
+        "name": "Dan Cook",
+        "role": "AR1"
+      },
+      {
+        "name": "Lee Betts",
+        "role": "AR2"
+      },
+      {
+        "name": "Lewis Smith",
+        "role": "4th"
+      },
+      {
+        "name": "John Brooks",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 13,
+      "corners": 7,
+      "offsides": 2
+    },
+    "away": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 13,
+      "corners": 5,
+      "offsides": 1
+    }
+  },
+  "2026-12-19_Manchester City_Hull City": {
+    "officials": [
+      {
+        "name": "Simon Hooper",
+        "role": "Referee"
+      },
+      {
+        "name": "Adrian Holmes",
+        "role": "AR1"
+      },
+      {
+        "name": "Simon Long",
+        "role": "AR2"
+      },
+      {
+        "name": "Robert Jones",
+        "role": "4th"
+      },
+      {
+        "name": "Joshua Smith",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 5,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 8,
+      "corners": 4,
+      "offsides": 1
+    }
+  },
+  "2026-12-20_Arsenal_Manchester United": {
+    "officials": [
+      {
+        "name": "Jarred Gillett",
+        "role": "Referee"
+      },
+      {
+        "name": "Neil Davies",
+        "role": "AR1"
+      },
+      {
+        "name": "Nick Greenhalgh",
+        "role": "AR2"
+      },
+      {
+        "name": "Simon Hooper",
+        "role": "4th"
+      },
+      {
+        "name": "James Bell",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 11,
+      "corners": 4,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 4,
+      "redCards": 0,
+      "fouls": 12,
+      "corners": 6,
+      "offsides": 2
+    }
+  },
+  "2026-12-20_Brighton and Hove Albion_Ipswich Town": {
+    "officials": [
+      {
+        "name": "Adam Herczeg",
+        "role": "Referee"
+      },
+      {
+        "name": "Constantine Hatzidakis",
+        "role": "AR1"
+      },
+      {
+        "name": "Alex James",
+        "role": "AR2"
+      },
+      {
+        "name": "Thomas Bramall",
+        "role": "4th"
+      },
+      {
+        "name": "Paul Tierney",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 1,
+      "redCards": 0,
+      "fouls": 4,
+      "corners": 12,
+      "offsides": 3
+    },
+    "away": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 6,
+      "corners": 1,
+      "offsides": 0
+    }
+  },
+  "2026-12-20_Nottingham Forest_Everton": {
+    "officials": [
+      {
+        "name": "Samuel Barrott",
+        "role": "Referee"
+      },
+      {
+        "name": "James Mainwaring",
+        "role": "AR1"
+      },
+      {
+        "name": "Wade Smith",
+        "role": "AR2"
+      },
+      {
+        "name": "Chris Kavanagh",
+        "role": "4th"
+      },
+      {
+        "name": "Tim Wood",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 15,
+      "corners": 4,
+      "offsides": 1
+    },
+    "away": {
+      "yellowCards": 3,
+      "redCards": 0,
+      "fouls": 12,
+      "corners": 3,
+      "offsides": 1
+    }
+  },
+  "2026-12-20_Sunderland_Crystal Palace": {
+    "officials": [
+      {
+        "name": "Andrew Madley",
+        "role": "Referee"
+      },
+      {
+        "name": "Nicholas Hopton",
+        "role": "AR1"
+      },
+      {
+        "name": "Craig Taylor",
+        "role": "AR2"
+      },
+      {
+        "name": "Anthony Backhouse",
+        "role": "4th"
+      },
+      {
+        "name": "Peter Bankes",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 14,
+      "corners": 7,
+      "offsides": 3
+    },
+    "away": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 14,
+      "corners": 2,
+      "offsides": 3
+    }
+  },
+  "2026-12-21_Chelsea_Aston Villa": {
+    "officials": [
+      {
+        "name": "John Brooks",
+        "role": "Referee"
+      },
+      {
+        "name": "Adam Nunn",
+        "role": "AR1"
+      },
+      {
+        "name": "Akil Howson",
+        "role": "AR2"
+      },
+      {
+        "name": "Elliot Bell",
+        "role": "4th"
+      },
+      {
+        "name": "Paul Howard",
+        "role": "VAR"
+      }
+    ],
+    "home": {
+      "yellowCards": 2,
+      "redCards": 0,
+      "fouls": 12,
+      "corners": 8,
+      "offsides": 5
+    },
+    "away": {
+      "yellowCards": 5,
+      "redCards": 1,
+      "fouls": 24,
+      "corners": 0,
+      "offsides": 0
+    }
   }
 }

@@ -17600,7 +17600,7 @@
     },
     {
       "id": "31332",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "244",
         "title": "Brentford",
@@ -17612,18 +17612,14 @@
         "short_title": "NEW"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "1",
+        "a": "4"
       },
       "datetime": "2026-12-19 12:30:00"
     },
     {
       "id": "31330",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "73",
         "title": "Bournemouth",
@@ -17635,18 +17631,14 @@
         "short_title": "COV"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "1",
+        "a": "1"
       },
       "datetime": "2026-12-19 15:00:00"
     },
     {
       "id": "31335",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "245",
         "title": "Leeds",
@@ -17658,18 +17650,14 @@
         "short_title": "FLH"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "3",
+        "a": "0"
       },
       "datetime": "2026-12-19 15:00:00"
     },
     {
       "id": "31337",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "88",
         "title": "Manchester City",
@@ -17681,18 +17669,14 @@
         "short_title": "HUL"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "1"
       },
       "datetime": "2026-12-19 15:00:00"
     },
     {
       "id": "31336",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "87",
         "title": "Liverpool",
@@ -17704,18 +17688,14 @@
         "short_title": "TOT"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "1"
       },
       "datetime": "2026-12-19 17:30:00"
     },
     {
       "id": "31333",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "220",
         "title": "Brighton",
@@ -17727,18 +17707,14 @@
         "short_title": "IPS"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "4",
+        "a": "0"
       },
       "datetime": "2026-12-20 14:00:00"
     },
     {
       "id": "31338",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "249",
         "title": "Nottingham Forest",
@@ -17750,18 +17726,14 @@
         "short_title": "EVE"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "1"
       },
       "datetime": "2026-12-20 14:00:00"
     },
     {
       "id": "31339",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "77",
         "title": "Sunderland",
@@ -17773,18 +17745,14 @@
         "short_title": "CRY"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "2",
+        "a": "2"
       },
       "datetime": "2026-12-20 14:00:00"
     },
     {
       "id": "31331",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "83",
         "title": "Arsenal",
@@ -17796,18 +17764,14 @@
         "short_title": "MUN"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "3",
+        "a": "2"
       },
       "datetime": "2026-12-20 16:30:00"
     },
     {
       "id": "31334",
-      "isResult": false,
+      "isResult": true,
       "h": {
         "id": "80",
         "title": "Chelsea",
@@ -17819,12 +17783,8 @@
         "short_title": "AVL"
       },
       "goals": {
-        "h": null,
-        "a": null
-      },
-      "xG": {
-        "h": null,
-        "a": null
+        "h": "0",
+        "a": "2"
       },
       "datetime": "2026-12-21 20:00:00"
     },
