@@ -7558,9 +7558,9 @@
         "matchId": "31340",
         "matchweek": 17,
         "kickoff": "2026-12-26 12:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 2,
           "name": "Aston Villa",
           "id": "71",
           "shortName": "Aston Villa",
@@ -7568,7 +7568,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Leeds United",
           "id": "245",
           "shortName": "Leeds United",
@@ -7576,16 +7576,38 @@
           "redCards": 0
         },
         "ground": "Villa Park",
-        "attendance": null,
-        "stats": null
+        "attendance": 36701,
+        "stats": {
+          "referee": "Robert Jones",
+          "fbref": {
+            "home": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 9,
+              "corners": 5,
+              "offsides": 1
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 13,
+              "corners": 5,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31343",
         "matchweek": 17,
         "kickoff": "2026-12-26 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Everton",
           "id": "72",
           "shortName": "Everton",
@@ -7593,7 +7615,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 2,
           "name": "Sunderland",
           "id": "77",
           "shortName": "Sunderland",
@@ -7602,15 +7624,37 @@
         },
         "ground": "Hill Dickinson Stadium",
         "attendance": null,
-        "stats": null
+        "stats": {
+          "referee": "Tony Harrington",
+          "fbref": {
+            "home": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 11,
+              "offsides": 4
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 8,
+              "corners": 4,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31344",
         "matchweek": 17,
         "kickoff": "2026-12-26 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Fulham",
           "id": "228",
           "shortName": "Fulham",
@@ -7618,7 +7662,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 4,
           "name": "Brighton and Hove Albion",
           "id": "220",
           "shortName": "Brighton and Hove Albion",
@@ -7626,16 +7670,38 @@
           "redCards": 0
         },
         "ground": "Craven Cottage",
-        "attendance": null,
-        "stats": null
+        "attendance": 27338,
+        "stats": {
+          "referee": "Thomas Kirk",
+          "fbref": {
+            "home": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 7,
+              "corners": 4,
+              "offsides": 3
+            },
+            "away": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 18,
+              "corners": 11,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31345",
         "matchweek": 17,
         "kickoff": "2026-12-26 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 0,
           "name": "Ipswich Town",
           "id": "285",
           "shortName": "Ipswich Town",
@@ -7643,7 +7709,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Brentford",
           "id": "244",
           "shortName": "Brentford",
@@ -7651,16 +7717,38 @@
           "redCards": 0
         },
         "ground": "Portman Road Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 28362,
+        "stats": {
+          "referee": "Craig Pawson",
+          "fbref": {
+            "home": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 2,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 0,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 3,
+              "offsides": 3
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31348",
         "matchweek": 17,
         "kickoff": "2026-12-26 15:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Tottenham Hotspur",
           "id": "82",
           "shortName": "Tottenham Hotspur",
@@ -7668,7 +7756,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Bournemouth",
           "id": "73",
           "shortName": "Bournemouth",
@@ -7676,16 +7764,38 @@
           "redCards": 0
         },
         "ground": "Tottenham Hotspur Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 61112,
+        "stats": {
+          "referee": "Samuel Barrott",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 18,
+              "corners": 5,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 12,
+              "corners": 4,
+              "offsides": 3
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31349",
         "matchweek": 17,
         "kickoff": "2026-12-26 17:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Hull City",
           "id": "91",
           "shortName": "Hull City",
@@ -7693,7 +7803,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Liverpool",
           "id": "87",
           "shortName": "Liverpool",
@@ -7701,16 +7811,38 @@
           "redCards": 0
         },
         "ground": "MKM Stadium",
-        "attendance": null,
-        "stats": null
+        "attendance": 24470,
+        "stats": {
+          "referee": "Darren England",
+          "fbref": {
+            "home": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 8,
+              "corners": 2,
+              "offsides": 5
+            },
+            "away": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 10,
+              "corners": 8,
+              "offsides": 0
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31347",
         "matchweek": 17,
         "kickoff": "2026-12-26 20:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Newcastle United",
           "id": "86",
           "shortName": "Newcastle United",
@@ -7718,7 +7850,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 2,
           "name": "Manchester City",
           "id": "88",
           "shortName": "Manchester City",
@@ -7726,16 +7858,38 @@
           "redCards": 0
         },
         "ground": "St James' Park",
-        "attendance": null,
-        "stats": null
+        "attendance": 52473,
+        "stats": {
+          "referee": "Stuart Attwell",
+          "fbref": {
+            "home": {
+              "yellowCards": 0,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 6,
+              "offsides": 5
+            },
+            "away": {
+              "yellowCards": 1,
+              "redCards": 0,
+              "fouls": 15,
+              "corners": 4,
+              "offsides": 0
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31341",
         "matchweek": 17,
         "kickoff": "2026-12-27 14:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Coventry City",
           "id": "294",
           "shortName": "Coventry City",
@@ -7743,7 +7897,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 3,
           "name": "Chelsea",
           "id": "80",
           "shortName": "Chelsea",
@@ -7751,16 +7905,38 @@
           "redCards": 0
         },
         "ground": "Coventry Building Society Arena",
-        "attendance": null,
-        "stats": null
+        "attendance": 31729,
+        "stats": {
+          "referee": "Farai Hallam",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 15,
+              "corners": 5,
+              "offsides": 2
+            },
+            "away": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 11,
+              "corners": 1,
+              "offsides": 0
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31346",
         "matchweek": 17,
         "kickoff": "2026-12-27 16:30:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 2,
           "name": "Manchester United",
           "id": "89",
           "shortName": "Manchester United",
@@ -7768,7 +7944,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 0,
           "name": "Nottingham Forest",
           "id": "249",
           "shortName": "Nottingham Forest",
@@ -7776,16 +7952,38 @@
           "redCards": 0
         },
         "ground": "Old Trafford",
-        "attendance": null,
-        "stats": null
+        "attendance": 74118,
+        "stats": {
+          "referee": "Andrew Madley",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 9,
+              "corners": 7,
+              "offsides": 3
+            },
+            "away": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 2,
+              "offsides": 1
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       },
       {
         "matchId": "31342",
         "matchweek": 17,
         "kickoff": "2026-12-27 19:00:00",
-        "period": "Scheduled",
+        "period": "FullTime",
         "homeTeam": {
-          "score": null,
+          "score": 1,
           "name": "Crystal Palace",
           "id": "78",
           "shortName": "Crystal Palace",
@@ -7793,7 +7991,7 @@
           "redCards": 0
         },
         "awayTeam": {
-          "score": null,
+          "score": 1,
           "name": "Arsenal",
           "id": "83",
           "shortName": "Arsenal",
@@ -7801,8 +7999,30 @@
           "redCards": 0
         },
         "ground": "Selhurst Park",
-        "attendance": null,
-        "stats": null
+        "attendance": 25173,
+        "stats": {
+          "referee": "Paul Tierney",
+          "fbref": {
+            "home": {
+              "yellowCards": 2,
+              "redCards": 0,
+              "fouls": 14,
+              "corners": 1,
+              "offsides": 3
+            },
+            "away": {
+              "yellowCards": 3,
+              "redCards": 0,
+              "fouls": 13,
+              "corners": 9,
+              "offsides": 2
+            }
+          },
+          "understat": {
+            "homeXg": 0,
+            "awayXg": 0
+          }
+        }
       }
     ],
     "18": [
@@ -9319,27 +9539,52 @@
     ],
     "24": [
       {
-        "matchId": "31415",
+        "matchId": "31411",
         "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
+        "kickoff": "2027-02-05 20:00:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
-          "name": "Arsenal",
-          "id": "83",
-          "shortName": "Arsenal",
-          "abbr": "ARS",
+          "name": "Leeds United",
+          "id": "245",
+          "shortName": "Leeds United",
+          "abbr": "LED",
           "redCards": 0
         },
         "awayTeam": {
           "score": null,
-          "name": "Liverpool",
-          "id": "87",
-          "shortName": "Liverpool",
-          "abbr": "LIV",
+          "name": "Bournemouth",
+          "id": "73",
+          "shortName": "Bournemouth",
+          "abbr": "BOU",
           "redCards": 0
         },
-        "ground": "Emirates Stadium",
+        "ground": "Elland Road",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31410",
+        "matchweek": 24,
+        "kickoff": "2027-02-06 12:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Ipswich Town",
+          "id": "285",
+          "shortName": "Ipswich Town",
+          "abbr": "IPS",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Tottenham Hotspur",
+          "id": "82",
+          "shortName": "Tottenham Hotspur",
+          "abbr": "TOT",
+          "redCards": 0
+        },
+        "ground": "Portman Road Stadium",
         "attendance": null,
         "stats": null
       },
@@ -9394,131 +9639,6 @@
         "stats": null
       },
       {
-        "matchId": "31418",
-        "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Everton",
-          "id": "72",
-          "shortName": "Everton",
-          "abbr": "EVE",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Newcastle United",
-          "id": "86",
-          "shortName": "Newcastle United",
-          "abbr": "NEW",
-          "redCards": 0
-        },
-        "ground": "Hill Dickinson Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31419",
-        "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Fulham",
-          "id": "228",
-          "shortName": "Fulham",
-          "abbr": "FLH",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Manchester City",
-          "id": "88",
-          "shortName": "Manchester City",
-          "abbr": "MCI",
-          "redCards": 0
-        },
-        "ground": "Craven Cottage",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31410",
-        "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Ipswich Town",
-          "id": "285",
-          "shortName": "Ipswich Town",
-          "abbr": "IPS",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Tottenham Hotspur",
-          "id": "82",
-          "shortName": "Tottenham Hotspur",
-          "abbr": "TOT",
-          "redCards": 0
-        },
-        "ground": "Portman Road Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31411",
-        "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Leeds United",
-          "id": "245",
-          "shortName": "Leeds United",
-          "abbr": "LED",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Bournemouth",
-          "id": "73",
-          "shortName": "Bournemouth",
-          "abbr": "BOU",
-          "redCards": 0
-        },
-        "ground": "Elland Road",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31412",
-        "matchweek": 24,
-        "kickoff": "2027-02-06 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Manchester United",
-          "id": "89",
-          "shortName": "Manchester United",
-          "abbr": "MUN",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Chelsea",
-          "id": "80",
-          "shortName": "Chelsea",
-          "abbr": "CHE",
-          "redCards": 0
-        },
-        "ground": "Old Trafford",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31413",
         "matchweek": 24,
         "kickoff": "2027-02-06 15:00:00",
@@ -9567,13 +9687,113 @@
         "ground": "Stadium of Light",
         "attendance": null,
         "stats": null
+      },
+      {
+        "matchId": "31412",
+        "matchweek": 24,
+        "kickoff": "2027-02-06 17:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Manchester United",
+          "id": "89",
+          "shortName": "Manchester United",
+          "abbr": "MUN",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Chelsea",
+          "id": "80",
+          "shortName": "Chelsea",
+          "abbr": "CHE",
+          "redCards": 0
+        },
+        "ground": "Old Trafford",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31418",
+        "matchweek": 24,
+        "kickoff": "2027-02-07 14:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Everton",
+          "id": "72",
+          "shortName": "Everton",
+          "abbr": "EVE",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Newcastle United",
+          "id": "86",
+          "shortName": "Newcastle United",
+          "abbr": "NEW",
+          "redCards": 0
+        },
+        "ground": "Hill Dickinson Stadium",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31419",
+        "matchweek": 24,
+        "kickoff": "2027-02-07 14:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Fulham",
+          "id": "228",
+          "shortName": "Fulham",
+          "abbr": "FLH",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Manchester City",
+          "id": "88",
+          "shortName": "Manchester City",
+          "abbr": "MCI",
+          "redCards": 0
+        },
+        "ground": "Craven Cottage",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31415",
+        "matchweek": 24,
+        "kickoff": "2027-02-07 16:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Arsenal",
+          "id": "83",
+          "shortName": "Arsenal",
+          "abbr": "ARS",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Liverpool",
+          "id": "87",
+          "shortName": "Liverpool",
+          "abbr": "LIV",
+          "redCards": 0
+        },
+        "ground": "Emirates Stadium",
+        "attendance": null,
+        "stats": null
       }
     ],
     "25": [
       {
         "matchId": "31420",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-09 19:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9596,34 +9816,9 @@
         "stats": null
       },
       {
-        "matchId": "31421",
-        "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Coventry City",
-          "id": "294",
-          "shortName": "Coventry City",
-          "abbr": "COV",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Liverpool",
-          "id": "87",
-          "shortName": "Liverpool",
-          "abbr": "LIV",
-          "redCards": 0
-        },
-        "ground": "Coventry Building Society Arena",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31422",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-09 19:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9646,9 +9841,84 @@
         "stats": null
       },
       {
+        "matchId": "31425",
+        "matchweek": 25,
+        "kickoff": "2027-02-09 19:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Hull City",
+          "id": "91",
+          "shortName": "Hull City",
+          "abbr": "HUL",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Sunderland",
+          "id": "77",
+          "shortName": "Sunderland",
+          "abbr": "SUN",
+          "redCards": 0
+        },
+        "ground": "MKM Stadium",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31427",
+        "matchweek": 25,
+        "kickoff": "2027-02-09 20:15:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Manchester United",
+          "id": "89",
+          "shortName": "Manchester United",
+          "abbr": "MUN",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Brighton and Hove Albion",
+          "id": "220",
+          "shortName": "Brighton and Hove Albion",
+          "abbr": "BRI",
+          "redCards": 0
+        },
+        "ground": "Old Trafford",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31421",
+        "matchweek": 25,
+        "kickoff": "2027-02-10 19:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Coventry City",
+          "id": "294",
+          "shortName": "Coventry City",
+          "abbr": "COV",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Liverpool",
+          "id": "87",
+          "shortName": "Liverpool",
+          "abbr": "LIV",
+          "redCards": 0
+        },
+        "ground": "Coventry Building Society Arena",
+        "attendance": null,
+        "stats": null
+      },
+      {
         "matchId": "31423",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-10 19:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9673,7 +9943,7 @@
       {
         "matchId": "31424",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-10 19:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9696,84 +9966,9 @@
         "stats": null
       },
       {
-        "matchId": "31425",
-        "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Hull City",
-          "id": "91",
-          "shortName": "Hull City",
-          "abbr": "HUL",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Sunderland",
-          "id": "77",
-          "shortName": "Sunderland",
-          "abbr": "SUN",
-          "redCards": 0
-        },
-        "ground": "MKM Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31426",
-        "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Ipswich Town",
-          "id": "285",
-          "shortName": "Ipswich Town",
-          "abbr": "IPS",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Arsenal",
-          "id": "83",
-          "shortName": "Arsenal",
-          "abbr": "ARS",
-          "redCards": 0
-        },
-        "ground": "Portman Road Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31427",
-        "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Manchester United",
-          "id": "89",
-          "shortName": "Manchester United",
-          "abbr": "MUN",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Brighton and Hove Albion",
-          "id": "220",
-          "shortName": "Brighton and Hove Albion",
-          "abbr": "BRI",
-          "redCards": 0
-        },
-        "ground": "Old Trafford",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31428",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-10 19:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9798,7 +9993,7 @@
       {
         "matchId": "31429",
         "matchweek": 25,
-        "kickoff": "2027-02-10 20:00:00",
+        "kickoff": "2027-02-10 20:15:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9819,13 +10014,38 @@
         "ground": "Tottenham Hotspur Stadium",
         "attendance": null,
         "stats": null
+      },
+      {
+        "matchId": "31426",
+        "matchweek": 25,
+        "kickoff": "2027-02-11 20:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Ipswich Town",
+          "id": "285",
+          "shortName": "Ipswich Town",
+          "abbr": "IPS",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Arsenal",
+          "id": "83",
+          "shortName": "Arsenal",
+          "abbr": "ARS",
+          "redCards": 0
+        },
+        "ground": "Portman Road Stadium",
+        "attendance": null,
+        "stats": null
       }
     ],
     "26": [
       {
         "matchId": "31431",
         "matchweek": 26,
-        "kickoff": "2027-02-20 15:00:00",
+        "kickoff": "2027-02-20 12:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -9898,31 +10118,6 @@
         "stats": null
       },
       {
-        "matchId": "31433",
-        "matchweek": 26,
-        "kickoff": "2027-02-20 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Brighton and Hove Albion",
-          "id": "220",
-          "shortName": "Brighton and Hove Albion",
-          "abbr": "BRI",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Tottenham Hotspur",
-          "id": "82",
-          "shortName": "Tottenham Hotspur",
-          "abbr": "TOT",
-          "redCards": 0
-        },
-        "ground": "The American Express Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31434",
         "matchweek": 26,
         "kickoff": "2027-02-20 15:00:00",
@@ -9973,81 +10168,6 @@
         "stats": null
       },
       {
-        "matchId": "31436",
-        "matchweek": 26,
-        "kickoff": "2027-02-20 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Liverpool",
-          "id": "87",
-          "shortName": "Liverpool",
-          "abbr": "LIV",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Hull City",
-          "id": "91",
-          "shortName": "Hull City",
-          "abbr": "HUL",
-          "redCards": 0
-        },
-        "ground": "Anfield",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31437",
-        "matchweek": 26,
-        "kickoff": "2027-02-20 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Manchester City",
-          "id": "88",
-          "shortName": "Manchester City",
-          "abbr": "MCI",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Newcastle United",
-          "id": "86",
-          "shortName": "Newcastle United",
-          "abbr": "NEW",
-          "redCards": 0
-        },
-        "ground": "Etihad Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31438",
-        "matchweek": 26,
-        "kickoff": "2027-02-20 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Nottingham Forest",
-          "id": "249",
-          "shortName": "Nottingham Forest",
-          "abbr": "NOT",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Manchester United",
-          "id": "89",
-          "shortName": "Manchester United",
-          "abbr": "MUN",
-          "redCards": 0
-        },
-        "ground": "The City Ground",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31439",
         "matchweek": 26,
         "kickoff": "2027-02-20 15:00:00",
@@ -10071,31 +10191,156 @@
         "ground": "Stadium of Light",
         "attendance": null,
         "stats": null
-      }
-    ],
-    "27": [
+      },
       {
-        "matchId": "31440",
-        "matchweek": 27,
-        "kickoff": "2027-02-27 15:00:00",
+        "matchId": "31437",
+        "matchweek": 26,
+        "kickoff": "2027-02-20 17:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
-          "name": "Aston Villa",
-          "id": "71",
-          "shortName": "Aston Villa",
-          "abbr": "AVL",
+          "name": "Manchester City",
+          "id": "88",
+          "shortName": "Manchester City",
+          "abbr": "MCI",
           "redCards": 0
         },
         "awayTeam": {
           "score": null,
-          "name": "Chelsea",
-          "id": "80",
-          "shortName": "Chelsea",
-          "abbr": "CHE",
+          "name": "Newcastle United",
+          "id": "86",
+          "shortName": "Newcastle United",
+          "abbr": "NEW",
           "redCards": 0
         },
-        "ground": "Villa Park",
+        "ground": "Etihad Stadium",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31436",
+        "matchweek": 26,
+        "kickoff": "2027-02-21 14:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Liverpool",
+          "id": "87",
+          "shortName": "Liverpool",
+          "abbr": "LIV",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Hull City",
+          "id": "91",
+          "shortName": "Hull City",
+          "abbr": "HUL",
+          "redCards": 0
+        },
+        "ground": "Anfield",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31438",
+        "matchweek": 26,
+        "kickoff": "2027-02-21 16:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Nottingham Forest",
+          "id": "249",
+          "shortName": "Nottingham Forest",
+          "abbr": "NOT",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Manchester United",
+          "id": "89",
+          "shortName": "Manchester United",
+          "abbr": "MUN",
+          "redCards": 0
+        },
+        "ground": "The City Ground",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31433",
+        "matchweek": 26,
+        "kickoff": "2027-02-22 20:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Brighton and Hove Albion",
+          "id": "220",
+          "shortName": "Brighton and Hove Albion",
+          "abbr": "BRI",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Tottenham Hotspur",
+          "id": "82",
+          "shortName": "Tottenham Hotspur",
+          "abbr": "TOT",
+          "redCards": 0
+        },
+        "ground": "The American Express Stadium",
+        "attendance": null,
+        "stats": null
+      }
+    ],
+    "27": [
+      {
+        "matchId": "31444",
+        "matchweek": 27,
+        "kickoff": "2027-02-26 20:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Fulham",
+          "id": "228",
+          "shortName": "Fulham",
+          "abbr": "FLH",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Leeds United",
+          "id": "245",
+          "shortName": "Leeds United",
+          "abbr": "LED",
+          "redCards": 0
+        },
+        "ground": "Craven Cottage",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31445",
+        "matchweek": 27,
+        "kickoff": "2027-02-27 12:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Hull City",
+          "id": "91",
+          "shortName": "Hull City",
+          "abbr": "HUL",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Manchester City",
+          "id": "88",
+          "shortName": "Manchester City",
+          "abbr": "MCI",
+          "redCards": 0
+        },
+        "ground": "MKM Stadium",
         "attendance": null,
         "stats": null
       },
@@ -10175,56 +10420,6 @@
         "stats": null
       },
       {
-        "matchId": "31444",
-        "matchweek": 27,
-        "kickoff": "2027-02-27 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Fulham",
-          "id": "228",
-          "shortName": "Fulham",
-          "abbr": "FLH",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Leeds United",
-          "id": "245",
-          "shortName": "Leeds United",
-          "abbr": "LED",
-          "redCards": 0
-        },
-        "ground": "Craven Cottage",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31445",
-        "matchweek": 27,
-        "kickoff": "2027-02-27 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Hull City",
-          "id": "91",
-          "shortName": "Hull City",
-          "abbr": "HUL",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Manchester City",
-          "id": "88",
-          "shortName": "Manchester City",
-          "abbr": "MCI",
-          "redCards": 0
-        },
-        "ground": "MKM Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
         "matchId": "31446",
         "matchweek": 27,
         "kickoff": "2027-02-27 15:00:00",
@@ -10246,31 +10441,6 @@
           "redCards": 0
         },
         "ground": "Portman Road Stadium",
-        "attendance": null,
-        "stats": null
-      },
-      {
-        "matchId": "31447",
-        "matchweek": 27,
-        "kickoff": "2027-02-27 15:00:00",
-        "period": "Scheduled",
-        "homeTeam": {
-          "score": null,
-          "name": "Manchester United",
-          "id": "89",
-          "shortName": "Manchester United",
-          "abbr": "MUN",
-          "redCards": 0
-        },
-        "awayTeam": {
-          "score": null,
-          "name": "Arsenal",
-          "id": "83",
-          "shortName": "Arsenal",
-          "abbr": "ARS",
-          "redCards": 0
-        },
-        "ground": "Old Trafford",
         "attendance": null,
         "stats": null
       },
@@ -10302,7 +10472,7 @@
       {
         "matchId": "31449",
         "matchweek": 27,
-        "kickoff": "2027-02-27 15:00:00",
+        "kickoff": "2027-02-27 17:30:00",
         "period": "Scheduled",
         "homeTeam": {
           "score": null,
@@ -10321,6 +10491,56 @@
           "redCards": 0
         },
         "ground": "Tottenham Hotspur Stadium",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31440",
+        "matchweek": 27,
+        "kickoff": "2027-02-28 14:00:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Aston Villa",
+          "id": "71",
+          "shortName": "Aston Villa",
+          "abbr": "AVL",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Chelsea",
+          "id": "80",
+          "shortName": "Chelsea",
+          "abbr": "CHE",
+          "redCards": 0
+        },
+        "ground": "Villa Park",
+        "attendance": null,
+        "stats": null
+      },
+      {
+        "matchId": "31447",
+        "matchweek": 27,
+        "kickoff": "2027-02-28 16:30:00",
+        "period": "Scheduled",
+        "homeTeam": {
+          "score": null,
+          "name": "Manchester United",
+          "id": "89",
+          "shortName": "Manchester United",
+          "abbr": "MUN",
+          "redCards": 0
+        },
+        "awayTeam": {
+          "score": null,
+          "name": "Arsenal",
+          "id": "83",
+          "shortName": "Arsenal",
+          "abbr": "ARS",
+          "redCards": 0
+        },
+        "ground": "Old Trafford",
         "attendance": null,
         "stats": null
       }

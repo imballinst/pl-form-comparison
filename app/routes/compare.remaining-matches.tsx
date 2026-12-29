@@ -68,7 +68,7 @@ export default function RemainingMatches() {
         description={
           <>
             Compare the remaining matches of the current Premier League teams and show the equivalent fixture's results for the past 2
-            seasons. Teams with higher points have a higher FDR. Away matches have a slightly higher FDR.
+            seasons. Teams with higher points have a higher FDR, while away matches have a slightly higher FDR.
           </>
         }
       />
@@ -252,7 +252,7 @@ function RemainingMatchesTable({ teams, matchesAcrossSeasons }: { matchesAcrossS
     <Table>
       <TableHeader>
         <TableRow>
-          <TableHead>GW</TableHead>
+          <TableHead className="bg-red-500! w-fit!">GW</TableHead>
           {teams.map((team) => (
             <TableHead key={team} className="text-center">
               <div className="flex gap-x-2 justify-center items-center">
@@ -290,7 +290,7 @@ function RemainingMatchesTable({ teams, matchesAcrossSeasons }: { matchesAcrossS
 
           return (
             <TableRow key={`${row.gameweek}-${row.isRescheduled}`}>
-              <TableCell>
+              <TableCell className="bg-red-500! w-fit!">
                 <MatchweekNumber gameweek={row.gameweek} isRescheduled={row.isRescheduled} />
               </TableCell>
 
@@ -447,10 +447,10 @@ function getMatchFromOtherSeason(
     getAnchorKeyFromString(opponentInTarget, teamInTarget, team),
   ]
 
-  return anchorKeys
-    .map((key) => record[key])
-    .find((match) => match !== undefined && match.venue === venue)
-    ?? anchorKeys.map((key) => record[key]).find((match) => match !== undefined)
+  return (
+    anchorKeys.map((key) => record[key]).find((match) => match !== undefined && match.venue === venue) ??
+    anchorKeys.map((key) => record[key]).find((match) => match !== undefined)
+  )
 }
 
 function getMatchesAcrossSeasons(
